@@ -1,0 +1,20 @@
+{
+  "name": "playwright-assignment",
+  "version": "1.0.0",
+  "description": "Playwright UI and API automation assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --grep=UI",
+    "test:api": "playwright test --grep=API",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "keywords": ["playwright", "automation", "testing", "api", "ui"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
