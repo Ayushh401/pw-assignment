@@ -1,13 +1,20 @@
-# Playwright Automation Assignment
+## Screenshots# Playwright Automation Assignment
+
+
+<img width="1440" height="900" alt="Screenshot 2026-02-09 at 10 21 00 PM" src="https://github.com/user-attachments/assets/8d8708d0-8485-4332-b6b3-ce2b8575a0b8" />
+<img width="1440" height="900" alt="Screenshot 2026-02-09 at 10 21 08 PM" src="https://github.com/user-attachments/assets/8e6e2094-5476-49f0-a1a1-d0b5b1aedbee" />
 
 This project contains UI and API automation tests using Playwright with JavaScript.
 
 ## Project Structure
 
 ```
-playwright-assignment/
+playwright-assignment/<img width="1440" height="900" alt="Screenshot 2026-02-09 at 10 21 22 PM" src="https://github.com/user-attachments/assets/244a06b3-6f46-4d41-9135-a2fbcadc07cf" />
+
 ├── tests/
-│   ├── ui/
+│   ├── ui/<img width="1440" height="900" alt="Screenshot 2026-02-09 at 10 21 35 PM" src="https://github.com/user-attachments/as![Uploading Screenshot 2026-02-09 at 10.22.08 PM.png…]()
+sets/4d2c0a8d-16d2-487f-a63d-2d7016789bed" />
+
 │   │   └── bookstore.spec.js    # UI automation tests for demoqa.com bookstore
 │   └── api/
 │       └── reqres.spec.js       # API automation tests for reqres.in
